@@ -27,7 +27,7 @@ Glad you asked! For the first versions of Sanapsis, I hired and managed freelanc
 
 Now I do the development myself, with AI assistance. I decide what the product needs to do and judge whether the result is right. Claude Code writes much of the code with me, and I also use ChatGPT, Gemini and Cursor. I review and test everything against real therapy and research use. This is how I rebuilt the original Cordova-based Sanapsis app, which had become hard to maintain and update.
 
-Commits made with AI assistance carry a `Co-Authored-By` line, so you can always see where it was used.
+I mark commits made with AI assistance with a `Co-Authored-By` line.
 
 ## And what do I work with?
 
