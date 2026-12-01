@@ -14,10 +14,11 @@ The Sanapsis apps themselves are trilingual and live in private repositories: Sa
 
 | Project | What it is | Where it stands |
 |---|---|---|
-| [vft-analysis-tool-prototype](https://github.com/nanalehtinen/vft-analysis-tool-prototype) | A scoring tool for verbal fluency tasks, based on the protocol we published in [Lehtinen, Luotonen & Kautto (2023)](https://doi.org/10.1080/23279095.2021.1973471). | WIP. A prototype of the workflow and interface, analysis engine TBA. [Try the demo](https://nanalehtinen.github.io/vft-analysis-tool-prototype/) |
-| [Sanapsis-website](https://github.com/nanalehtinen/Sanapsis-website) | Website for the Sanapsis app family in English, Finnish and Swedish: [Sanapsis.com](https://www.sanapsis.com) | Live at [sanapsis.com](https://www.sanapsis.com) |
-| [puheklinikka-website](https://github.com/nanalehtinen/puheklinikka-website) | Website for my company Puheklinikka NET Oy Speech Clinic Ltd.: [Puheklinikka.net](https://www.puheklinikka.net) | Live at [puheklinikka.net](https://www.puheklinikka.net). |
+| [VFT analysis tool](https://nanalehtinen.github.io/vft-analysis-tool-prototype/) | A scoring tool for verbal fluency tasks, based on the protocol we published in [Lehtinen, Luotonen & Kautto (2023)](https://doi.org/10.1080/23279095.2021.1973471). | WIP. A prototype of the workflow and interface, analysis engine TBA. [Try the demo](https://nanalehtinen.github.io/vft-analysis-tool-prototype/), code is private. |
+| [Sanapsis website](https://www.sanapsis.com) | Website for the Sanapsis app family in English, Finnish and Swedish: [Sanapsis.com](https://www.sanapsis.com) | Live at [sanapsis.com](https://www.sanapsis.com) |
+| [Puheklinikka website](https://www.puheklinikka.net) | Website for my company Puheklinikka NET Oy Speech Clinic Ltd.: [Puheklinikka.net](https://www.puheklinikka.net) | Live at [puheklinikka.net](https://www.puheklinikka.net). |
 | [Locale Guidance for Voice Agent Configuration](https://nanalehtinen.github.io/Locale-Guidance-for-Voice-Agent-Configuration/) | A localization tool: language experts answer a questionnaire about tone, formality and empathy in their locale, and get a configuration for customer service AI agents. | [Try the demo](https://nanalehtinen.github.io/Locale-Guidance-for-Voice-Agent-Configuration/), code is private. |
+| [Portfolio](https://nanalehtinen.github.io/portfolio/) | My design work, prototypes, writing and tooling in one place. | Live. |
 | [Writing portfolio](https://nanalehtinen.github.io/Writing-voice-portfolio/) | Writing samples across registers, from clinical to consumer, in English, Finnish and Swedish. Each sample comes with a content design note. | Live. |
 
 ## How do I use AI in development?
