@@ -10,7 +10,7 @@ My work builds on Nordic clarity and radiates Californian warmth.
 
 Try the prototypes: [Locale Guidance for Voice Agents](https://nanalehtinen.github.io/Locale-Guidance-for-Voice-Agent-Configuration/) · [VFT Scoring Tool](https://nanalehtinen.github.io/vft-analysis-tool-prototype/)
 
-I build tools for speech therapy and research, and like to explore ideas to support my work in localization and research. The code lives in private repositories. [Writing samples are in my writing portfolio](https://nanalehtinen.github.io/Writing-voice-portfolio/).
+I build tools for speech therapy, and like to explore ideas to support my work in localization and research. The code lives in private repositories. [Writing samples are in my writing portfolio](https://nanalehtinen.github.io/Writing-voice-portfolio/).
 
 ## How do I use AI in development?
 
