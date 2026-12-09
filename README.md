@@ -10,7 +10,7 @@ My work builds on Nordic clarity and radiates Californian warmth.
 
 I build tools for speech therapy, and like to explore ideas to support my work in localization and research. The code lives in private repositories. Quick links: [Locale Guidance for Voice Agents](https://nanalehtinen.github.io/Locale-Guidance-for-Voice-Agent-Configuration/) · [VFT Scoring Tool](https://nanalehtinen.github.io/vft-analysis-tool-prototype/)
 
-My PhD (University of Turku, 2025) was a Finnish-English bilingual project on language attrition and spoken-language assessment. It produced three peer-reviewed articles and a public dataset, [amersuom](https://urn.fi/urn:nbn:fi:lb-2024082921), in the Language Bank of Finland.
+My PhD (University of Turku, 2025) was a Finnish-English bilingual project on language attrition and spoken-language assessment. It produced three peer-reviewed articles and a public dataset, [amersuom](https://clarino.uib.no/comedi/editor/lb-2024081921), in the Language Bank of Finland.
 
 [Writing samples are in my writing portfolio](https://nanalehtinen.github.io/Writing-voice-portfolio/).
 
