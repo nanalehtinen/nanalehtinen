@@ -8,6 +8,8 @@ My work builds on Nordic clarity and radiates Californian warmth.
 
 **In my [portfolio](https://nanalehtinen.github.io/portfolio/).**
 
+Try the prototypes: [Locale Guidance for Voice Agents](https://nanalehtinen.github.io/Locale-Guidance-for-Voice-Agent-Configuration/) · [VFT Scoring Tool](https://nanalehtinen.github.io/vft-analysis-tool-prototype/)
+
 I build tools for speech therapy and research, and prototypes that turn linguistic and cultural knowledge into settings for locale-specific voice agents. The code lives in private repositories. [Writing samples are in my writing portfolio](https://nanalehtinen.github.io/Writing-voice-portfolio/).
 
 ## How do I use AI in development?
@@ -29,4 +31,4 @@ My PhD (University of Turku, 2025) was a Finnish-English bilingual project on la
 
 ## Say hi
 
-[Portfolio](https://nanalehtinen.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/nana-lehtinen) · San Jose, CA
+[Portfolio](https://nanalehtinen.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/nana-lehtinen) · [nana.lehtinen@gmail.com](mailto:nana.lehtinen@gmail.com) · San Jose, CA
