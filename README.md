@@ -24,4 +24,4 @@ I mark commits made with AI assistance with a `Co-Authored-By` line.
 
 ## Say hi
 
-[Portfolio](https://nanalehtinen.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/nana-lehtinen) · [nana.lehtinen@gmail.com](mailto:nana.lehtinen@gmail.com) · San Jose, CA
+[LinkedIn](https://www.linkedin.com/in/nana-lehtinen) · [nana.lehtinen@gmail.com](mailto:nana.lehtinen@gmail.com) · San Jose, CA
