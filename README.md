@@ -8,9 +8,7 @@ My work builds on Nordic clarity and radiates Californian warmth.
 
 **In my [portfolio](https://nanalehtinen.github.io/portfolio/).**
 
-I build tools for speech therapy, and like to explore ideas to support my work in localization and research. The code lives in private repositories.
-
-Try the prototypes: [Locale Guidance for Voice Agents](https://nanalehtinen.github.io/Locale-Guidance-for-Voice-Agent-Configuration/) · [VFT Scoring Tool](https://nanalehtinen.github.io/vft-analysis-tool-prototype/)
+I build tools for speech therapy, and like to explore ideas to support my work in localization and research. The code lives in private repositories. Quick links: [Locale Guidance for Voice Agents](https://nanalehtinen.github.io/Locale-Guidance-for-Voice-Agent-Configuration/) · [VFT Scoring Tool](https://nanalehtinen.github.io/vft-analysis-tool-prototype/)
 
 [Writing samples are in my writing portfolio](https://nanalehtinen.github.io/Writing-voice-portfolio/).
 
